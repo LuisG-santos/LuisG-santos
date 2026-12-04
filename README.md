@@ -1,86 +1,109 @@
-# Luis Gustavo Nunes — Desenvolvedor Web
+# Luis Gustavo Nunes | Software Developer
 
-Desenvolvedor web com experiência prática em aplicações fullstack — do design da API ao deploy em produção.  
-Atualmente construindo o **SpoDop**, uma plataforma SaaS para o agronegócio, e atuando como único dev frontend no **GUNP**, um sistema de monitoramento industrial com contexto de produto real.
+**Fullstack & Backend · APIs REST · Automação com AWS**
+
+Desenvolvo aplicações web, APIs e integrações. Em IT Automation no **BTG Pactual**, trabalhei com interfaces em React e TypeScript, APIs em Python com AWS Lambda e automações integradas a MySQL e SendGrid. No meu TCC, o **GUNP**, defini a arquitetura da aplicação e ajudei a conduzir as decisões técnicas da equipe.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisgustavo-nunes)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:luisgustavo.nunes@icloud.com)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=icloud&logoColor=white)](mailto:luisgustavo.nunes@icloud.com)
+
+---
+
+## Experiência
+
+### BTG Pactual | Summer Intern em IT Automation
+
+**Setembro a dezembro de 2026**
+
+- Desenvolvi interfaces internas em **React e TypeScript**, incluindo tabelas com filtros e paginação integradas às APIs.
+- Implementei endpoints em **Python e AWS Lambda**, com consultas ao MySQL, filtros e paginação.
+- Trabalhei em rotinas agendadas que consultam o **MySQL** e usam o **SendGrid** para automatizar o envio de e-mails.
+- Medi separadamente os tempos de consultas ao banco e de resposta da aplicação para investigar gargalos.
 
 ---
 
 ## Stack
 
-<div>
-  <img alt="Next.js" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
-  <img alt="React" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img alt="TypeScript" height="32" width="42" src="https://skillicons.dev/icons?i=js">
-  <img alt="TypeScript" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-  <img alt="Node.js" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-  <img alt="Express" height="32" width="42" src="https://skillicons.dev/icons?i=express">
-  <img alt="PostgreSQL" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img alt="Prisma" height="32" width="42" src="https://skillicons.dev/icons?i=prisma">
-  <img alt="Tailwind" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg">
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+| Área | Tecnologias |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS, shadcn/ui |
+| Backend | Python, FastAPI, Node.js, Express, APIs REST |
+| Dados | PostgreSQL, MySQL, Prisma |
+| Cloud e ferramentas | AWS Lambda, S3, SQS, RDS, EC2, Vercel, Git, Azure DevOps |
 
 ---
 
 ## Projetos
 
-### [SpoDop](https://github.com/LuisG-santos/spodop-api) — Plataforma SaaS para o Agronegócio
-> Em desenvolvimento ativo
+### [GUNP](https://github.com/MateusGanda/Nivelamento-de-Processos) | Gestão de processos industriais
 
-Plataforma web para gestão de propriedades rurais — monitoramento climático, controle de aplicações de defensivos e assistente de IA planejado.
+> Trabalho de Conclusão de Curso em Ciência da Computação na UNIP · Desenvolvido em equipe
 
-Decisões técnicas relevantes:
-- API REST dedicada com **Node.js + Express**, separada do frontend — pensando em reaproveitamento quando o app mobile for desenvolvido
-- Arquitetura em camadas: **Controllers → Use Cases → Repositories**, com injeção de dependência via factory functions
-- Modelagem relacional com **Prisma ORM + PostgreSQL**: entidades de Propriedade, Talhão, Aplicação e Usuário com FKs e campos nullable justificados tecnicamente
-- Auth com **JWT + bcrypt**, proteção contra user enumeration, validações com `validator.js`
+O GUNP conecta o planejamento da produção ao registro das execuções no chão de fábrica. O fluxo vai dos cadastros de produtos, postos e roteiros às ordens de produção e ao apontamento na ilha, onde o operador registra início, pausa, retomada e baixa. Esses registros alimentam indicadores de produção, tempos e carga por etapa e posto.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+**Minha atuação e decisões técnicas**
+
+- Defini a arquitetura de **monólito modular** e ajudei a coordenar a implementação e as decisões técnicas da equipe. A aplicação e a API REST ficam no mesmo projeto **Next.js**, com módulos separados por domínio.
+- A estrutura aplica princípios de **Clean Architecture** para separar regras de negócio e casos de uso da interface e da persistência em **PostgreSQL com Prisma**.
+- Implementei recursos compartilhados de paginação e ações em tabelas e contribuí com padrões de identificação e documentação técnica.
+- A equipe documentou um fluxo de **Specification-Driven Development (SDD)**, com especificações e orientações para implementação assistida por IA.
+
+**Stack:** Next.js, React, TypeScript, PostgreSQL, Prisma, Tailwind CSS.  
+[Documentação de arquitetura e SDD](https://github.com/MateusGanda/Nivelamento-de-Processos/blob/develop/docs/architecture/ARCHITECTURE.md) · [Contribuição: paginação e ações em tabelas](https://github.com/MateusGanda/Nivelamento-de-Processos/pull/90)
 
 ---
 
-### [Belivio](https://github.com/LuisG-santos/belivio) — SaaS de Agendamentos
-> Concluído · Deploy em produção com domínio personalizado
+### [Belivio](https://github.com/LuisG-santos/belivio) | SaaS de agendamentos para barbearias
 
-Plataforma de agendamentos com arquitetura multi-tenant — desenvolvimento fullstack completo, do banco ao deploy.
+> Projeto pessoal fullstack · PWA
 
-- Arquitetura **multi-tenant** com isolamento de dados por tenant
-- Backend com **API Routes (Next.js)**, lógica de agendamento e regras de negócio
-- Modelagem e manipulação de dados com **Prisma + PostgreSQL**
-- Deploy em produção na **Vercel** com domínio personalizado
+Aplicação para clientes consultarem serviços e reservarem horários, com uma área separada para a gestão do estabelecimento.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+**Decisões técnicas**
+
+- Usei uma arquitetura **multi-tenant por subdomínio** para atender diferentes barbearias com a mesma aplicação, separando os dados por estabelecimento.
+- Modelei serviços, disponibilidade e reservas em **PostgreSQL com Prisma**. Os horários disponíveis são calculados conforme a agenda do estabelecimento e as reservas já registradas.
+- Separei os acessos de cliente e proprietário, integrei login com Google e configurei a aplicação como **PWA** para instalação pelo navegador.
+
+**Stack:** Next.js, React, TypeScript, PostgreSQL, Prisma, Auth.js, Tailwind CSS, Vercel.
 
 ---
 
-### GUNP — Sistema de Monitoramento Industrial
-> Em desenvolvimento · TCC com contexto de produto real
+### Candidate Processor | Processamento assíncrono na AWS
 
-Aplicação web para monitoramento de linhas de produção industriais, desenvolvida em equipe para um cliente real.  
-Atuo como **único desenvolvedor frontend** — responsável por todas as telas, do onboarding ao dashboard analítico.
+> Projeto de estudo · Infraestrutura AWS desativada · Código e documentação disponíveis
 
-- Dashboards de desempenho para monitoramento em tempo real
-- Integração com APIs do backend (Node.js + PostgreSQL)
-- Trabalho colaborativo com reuniões semanais e orientação técnica
+Aplicação que recebe um CSV com notas, processa os dados em segundo plano e disponibiliza os candidatos que atingem a nota mínima.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+**Decisões técnicas**
+
+- A API em **FastAPI** cria um job e gera uma URL pré-assinada para o frontend enviar o CSV diretamente ao **S3**, sem passar o arquivo pelo servidor da API.
+- O evento de upload envia uma mensagem ao **SQS**. A fila separa o recebimento do arquivo do processamento feito pela **Lambda**.
+- O processamento grava os resultados no **PostgreSQL (RDS)**. O frontend em React consulta o andamento e exibe os resultados quando estão disponíveis.
+
+**Stack:** Python, FastAPI, React, AWS S3, SQS, Lambda, RDS e PostgreSQL.  
+[Repositório da API](https://github.com/LuisG-santos/candidate-processor-api) · [Repositório do frontend](https://github.com/LuisG-santos/candidate-processor-web)
 
 ---
 
-## Formação
+### [SpoDop](https://github.com/LuisG-santos/spodop-api) | Gestão de propriedades rurais
 
-**Bacharelado em Ciência da Computação** — UNIP, Araçatuba – SP  
-`02/2023 – 12/2026`
+> Projeto pessoal pausado
+
+API para gestão de propriedades, talhões e aplicações agrícolas. Estruturei o backend em camadas de **controllers, casos de uso e repositórios**, separado do frontend para permitir o reaproveitamento da API por outros clientes. A modelagem usa **PostgreSQL e Prisma**, com autenticação por **JWT**.
+
+**Stack:** Node.js, Express, TypeScript, PostgreSQL, Prisma.
+
+---
+
+## Formação e estudos
+
+- **Ciência da Computação** · Universidade Paulista (UNIP) · 2023–2026.
+- **Engenharia de Agentes de IA** · Alura, em andamento. Estudos em integração de agentes, RAG e MCP.
