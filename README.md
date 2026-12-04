@@ -13,12 +13,17 @@ Desenvolvo aplicações web, APIs e integrações. Em IT Automation no **BTG Pac
 
 ### BTG Pactual | Summer Intern em IT Automation
 
-**Setembro a dezembro de 2026**
+**09/2026 - 12/2026**
 
-- Desenvolvi interfaces internas em **React e TypeScript**, incluindo tabelas com filtros e paginação integradas às APIs.
-- Implementei endpoints em **Python e AWS Lambda**, com consultas ao MySQL, filtros e paginação.
-- Trabalhei em rotinas agendadas que consultam o **MySQL** e usam o **SendGrid** para automatizar o envio de e-mails.
-- Medi separadamente os tempos de consultas ao banco e de resposta da aplicação para investigar gargalos.
+**Atuação no desenvolvimento e evolução de aplicações internas da área Corporate, utilizadas diariamente por
+profissionais do Front Office do banco.**
+
+- Desenvolvimento de novas aplicações corporativas e manutenção de sistemas em produção, utilizando Python, React e TypeScript.
+- Implementação de automações de comunicação corporativa com AWS Lambda, MySQL e SendGrid, para envio de e-mails a destinatários estratégicos.
+- Desenvolvimento de API serverless com Python e AWS Lambda para consulta e disponibilização de dados internos.
+- Construção e aprimoramento de dashboards, tabelas e interfaces para visualização e gerenciamento de informações operacionais.
+- Participação na análise de requisitos, definição de soluções técnicas e integração entre frontend, backend e serviços AWS.
+- Desenvolvimento assistido por IA com GitHub Copilot, envolvendo análise de requisitos, planejamento técnico, interpretação de código e adaptação de soluções existentes.
 
 ---
 
@@ -36,7 +41,7 @@ Desenvolvo aplicações web, APIs e integrações. Em IT Automation no **BTG Pac
 | Frontend | React, Next.js, TypeScript, Tailwind CSS, shadcn/ui |
 | Backend | Python, FastAPI, Node.js, Express, APIs REST |
 | Dados | PostgreSQL, MySQL, Prisma |
-| Cloud e ferramentas | AWS Lambda, S3, SQS, RDS, EC2, Vercel, Git, Azure DevOps |
+| Cloud e ferramentas | AWS Lambda, S3, SQS, RDS, EC2, Vercel, Git/Github, GitHub Copilot, Azure DevOps |
 
 ---
 
